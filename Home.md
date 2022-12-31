@@ -1,0 +1,1 @@
+[docs](https://hufe.club/canvas-editor-docs/)
